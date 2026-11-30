@@ -1,0 +1,794 @@
+{
+  "000000301061.jpg": {
+    "mask_file": "000000301061_mask.png",
+    "category": "truck"
+  },
+  "000000261982.jpg": {
+    "mask_file": "000000261982_mask.png",
+    "category": "person"
+  },
+  "000000273760.jpg": {
+    "mask_file": "000000273760_mask.png",
+    "category": "person"
+  },
+  "000000248400.jpg": {
+    "mask_file": "000000248400_mask.png",
+    "category": "person"
+  },
+  "000000382030.jpg": {
+    "mask_file": "000000382030_mask.png",
+    "category": "dining table"
+  },
+  "000000405691.jpg": {
+    "mask_file": "000000405691_mask.png",
+    "category": "dining table"
+  },
+  "000000029596.jpg": {
+    "mask_file": "000000029596_mask.png",
+    "category": "couch"
+  },
+  "000000076547.jpg": {
+    "mask_file": "000000076547_mask.png",
+    "category": "train"
+  },
+  "000000056344.jpg": {
+    "mask_file": "000000056344_mask.png",
+    "category": "tv"
+  },
+  "000000080274.jpg": {
+    "mask_file": "000000080274_mask.png",
+    "category": "elephant"
+  },
+  "000000263474.jpg": {
+    "mask_file": "000000263474_mask.png",
+    "category": "toilet"
+  },
+  "000000384350.jpg": {
+    "mask_file": "000000384350_mask.png",
+    "category": "airplane"
+  },
+  "000000038829.jpg": {
+    "mask_file": "000000038829_mask.png",
+    "category": "motorcycle"
+  },
+  "000000287545.jpg": {
+    "mask_file": "000000287545_mask.png",
+    "category": "giraffe"
+  },
+  "000000365642.jpg": {
+    "mask_file": "000000365642_mask.png",
+    "category": "person"
+  },
+  "000000525286.jpg": {
+    "mask_file": "000000525286_mask.png",
+    "category": "clock"
+  },
+  "000000554595.jpg": {
+    "mask_file": "000000554595_mask.png",
+    "category": "surfboard"
+  },
+  "000000023272.jpg": {
+    "mask_file": "000000023272_mask.png",
+    "category": "car"
+  },
+  "000000363207.jpg": {
+    "mask_file": "000000363207_mask.png",
+    "category": "dining table"
+  },
+  "000000555005.jpg": {
+    "mask_file": "000000555005_mask.png",
+    "category": "bed"
+  },
+  "000000190637.jpg": {
+    "mask_file": "000000190637_mask.png",
+    "category": "bed"
+  },
+  "000000100274.jpg": {
+    "mask_file": "000000100274_mask.png",
+    "category": "train"
+  },
+  "000000375430.jpg": {
+    "mask_file": "000000375430_mask.png",
+    "category": "dining table"
+  },
+  "000000357501.jpg": {
+    "mask_file": "000000357501_mask.png",
+    "category": "scissors"
+  },
+  "000000183049.jpg": {
+    "mask_file": "000000183049_mask.png",
+    "category": "book"
+  },
+  "000000149622.jpg": {
+    "mask_file": "000000149622_mask.png",
+    "category": "bird"
+  },
+  "000000484978.jpg": {
+    "mask_file": "000000484978_mask.png",
+    "category": "dining table"
+  },
+  "000000185250.jpg": {
+    "mask_file": "000000185250_mask.png",
+    "category": "person"
+  },
+  "000000433774.jpg": {
+    "mask_file": "000000433774_mask.png",
+    "category": "parking meter"
+  },
+  "000000012667.jpg": {
+    "mask_file": "000000012667_mask.png",
+    "category": "banana"
+  },
+  "000000363188.jpg": {
+    "mask_file": "000000363188_mask.png",
+    "category": "person"
+  },
+  "000000007818.jpg": {
+    "mask_file": "000000007818_mask.png",
+    "category": "dining table"
+  },
+  "000000054654.jpg": {
+    "mask_file": "000000054654_mask.png",
+    "category": "person"
+  },
+  "000000425925.jpg": {
+    "mask_file": "000000425925_mask.png",
+    "category": "bottle"
+  },
+  "000000429761.jpg": {
+    "mask_file": "000000429761_mask.png",
+    "category": "person"
+  },
+  "000000319935.jpg": {
+    "mask_file": "000000319935_mask.png",
+    "category": "couch"
+  },
+  "000000017436.jpg": {
+    "mask_file": "000000017436_mask.png",
+    "category": "bench"
+  },
+  "000000440171.jpg": {
+    "mask_file": "000000440171_mask.png",
+    "category": "elephant"
+  },
+  "000000153568.jpg": {
+    "mask_file": "000000153568_mask.png",
+    "category": "stop sign"
+  },
+  "000000262440.jpg": {
+    "mask_file": "000000262440_mask.png",
+    "category": "toilet"
+  },
+  "000000478862.jpg": {
+    "mask_file": "000000478862_mask.png",
+    "category": "airplane"
+  },
+  "000000394275.jpg": {
+    "mask_file": "000000394275_mask.png",
+    "category": "bus"
+  },
+  "000000402473.jpg": {
+    "mask_file": "000000402473_mask.png",
+    "category": "cat"
+  },
+  "000000323151.jpg": {
+    "mask_file": "000000323151_mask.png",
+    "category": "dining table"
+  },
+  "000000462728.jpg": {
+    "mask_file": "000000462728_mask.png",
+    "category": "surfboard"
+  },
+  "000000009914.jpg": {
+    "mask_file": "000000009914_mask.png",
+    "category": "sandwich"
+  },
+  "000000177893.jpg": {
+    "mask_file": "000000177893_mask.png",
+    "category": "bus"
+  },
+  "000000368038.jpg": {
+    "mask_file": "000000368038_mask.png",
+    "category": "train"
+  },
+  "000000489842.jpg": {
+    "mask_file": "000000489842_mask.png",
+    "category": "person"
+  },
+  "000000397279.jpg": {
+    "mask_file": "000000397279_mask.png",
+    "category": "person"
+  },
+  "000000035326.jpg": {
+    "mask_file": "000000035326_mask.png",
+    "category": "oven"
+  },
+  "000000307074.jpg": {
+    "mask_file": "000000307074_mask.png",
+    "category": "traffic light"
+  },
+  "000000013004.jpg": {
+    "mask_file": "000000013004_mask.png",
+    "category": "dining table"
+  },
+  "000000289229.jpg": {
+    "mask_file": "000000289229_mask.png",
+    "category": "person"
+  },
+  "000000322724.jpg": {
+    "mask_file": "000000322724_mask.png",
+    "category": "person"
+  },
+  "000000221708.jpg": {
+    "mask_file": "000000221708_mask.png",
+    "category": "refrigerator"
+  },
+  "000000023359.jpg": {
+    "mask_file": "000000023359_mask.png",
+    "category": "person"
+  },
+  "000000043581.jpg": {
+    "mask_file": "000000043581_mask.png",
+    "category": "dining table"
+  },
+  "000000411665.jpg": {
+    "mask_file": "000000411665_mask.png",
+    "category": "cat"
+  },
+  "000000530457.jpg": {
+    "mask_file": "000000530457_mask.png",
+    "category": "vase"
+  },
+  "000000334483.jpg": {
+    "mask_file": "000000334483_mask.png",
+    "category": "person"
+  },
+  "000000166768.jpg": {
+    "mask_file": "000000166768_mask.png",
+    "category": "person"
+  },
+  "000000216419.jpg": {
+    "mask_file": "000000216419_mask.png",
+    "category": "clock"
+  },
+  "000000541291.jpg": {
+    "mask_file": "000000541291_mask.png",
+    "category": "sink"
+  },
+  "000000161609.jpg": {
+    "mask_file": "000000161609_mask.png",
+    "category": "person"
+  },
+  "000000000776.jpg": {
+    "mask_file": "000000000776_mask.png",
+    "category": "teddy bear"
+  },
+  "000000187585.jpg": {
+    "mask_file": "000000187585_mask.png",
+    "category": "person"
+  },
+  "000000253433.jpg": {
+    "mask_file": "000000253433_mask.png",
+    "category": "couch"
+  },
+  "000000411530.jpg": {
+    "mask_file": "000000411530_mask.png",
+    "category": "person"
+  },
+  "000000494188.jpg": {
+    "mask_file": "000000494188_mask.png",
+    "category": "chair"
+  },
+  "000000322352.jpg": {
+    "mask_file": "000000322352_mask.png",
+    "category": "dining table"
+  },
+  "000000033759.jpg": {
+    "mask_file": "000000033759_mask.png",
+    "category": "truck"
+  },
+  "000000565012.jpg": {
+    "mask_file": "000000565012_mask.png",
+    "category": "truck"
+  },
+  "000000309655.jpg": {
+    "mask_file": "000000309655_mask.png",
+    "category": "person"
+  },
+  "000000497628.jpg": {
+    "mask_file": "000000497628_mask.png",
+    "category": "couch"
+  },
+  "000000022479.jpg": {
+    "mask_file": "000000022479_mask.png",
+    "category": "person"
+  },
+  "000000054164.jpg": {
+    "mask_file": "000000054164_mask.png",
+    "category": "person"
+  },
+  "000000224093.jpg": {
+    "mask_file": "000000224093_mask.png",
+    "category": "cow"
+  },
+  "000000539962.jpg": {
+    "mask_file": "000000539962_mask.png",
+    "category": "dining table"
+  },
+  "000000524850.jpg": {
+    "mask_file": "000000524850_mask.png",
+    "category": "airplane"
+  },
+  "000000466339.jpg": {
+    "mask_file": "000000466339_mask.png",
+    "category": "cat"
+  },
+  "000000328430.jpg": {
+    "mask_file": "000000328430_mask.png",
+    "category": "person"
+  },
+  "000000384670.jpg": {
+    "mask_file": "000000384670_mask.png",
+    "category": "person"
+  },
+  "000000483050.jpg": {
+    "mask_file": "000000483050_mask.png",
+    "category": "bed"
+  },
+  "000000189828.jpg": {
+    "mask_file": "000000189828_mask.png",
+    "category": "airplane"
+  },
+  "000000577976.jpg": {
+    "mask_file": "000000577976_mask.png",
+    "category": "truck"
+  },
+  "000000460929.jpg": {
+    "mask_file": "000000460929_mask.png",
+    "category": "bottle"
+  },
+  "000000091619.jpg": {
+    "mask_file": "000000091619_mask.png",
+    "category": "stop sign"
+  },
+  "000000092839.jpg": {
+    "mask_file": "000000092839_mask.png",
+    "category": "bear"
+  },
+  "000000034257.jpg": {
+    "mask_file": "000000034257_mask.png",
+    "category": "carrot"
+  },
+  "000000370900.jpg": {
+    "mask_file": "000000370900_mask.png",
+    "category": "teddy bear"
+  },
+  "000000344816.jpg": {
+    "mask_file": "000000344816_mask.png",
+    "category": "train"
+  },
+  "000000530146.jpg": {
+    "mask_file": "000000530146_mask.png",
+    "category": "dining table"
+  },
+  "000000126107.jpg": {
+    "mask_file": "000000126107_mask.png",
+    "category": "bird"
+  },
+  "000000080949.jpg": {
+    "mask_file": "000000080949_mask.png",
+    "category": "laptop"
+  },
+  "000000507797.jpg": {
+    "mask_file": "000000507797_mask.png",
+    "category": "bus"
+  },
+  "000000135670.jpg": {
+    "mask_file": "000000135670_mask.png",
+    "category": "bicycle"
+  },
+  "000000357888.jpg": {
+    "mask_file": "000000357888_mask.png",
+    "category": "person"
+  },
+  "000000289702.jpg": {
+    "mask_file": "000000289702_mask.png",
+    "category": "dog"
+  },
+  "000000367228.jpg": {
+    "mask_file": "000000367228_mask.png",
+    "category": "person"
+  },
+  "000000462643.jpg": {
+    "mask_file": "000000462643_mask.png",
+    "category": "cell phone"
+  },
+  "000000055022.jpg": {
+    "mask_file": "000000055022_mask.png",
+    "category": "bicycle"
+  },
+  "000000270402.jpg": {
+    "mask_file": "000000270402_mask.png",
+    "category": "elephant"
+  },
+  "000000314264.jpg": {
+    "mask_file": "000000314264_mask.png",
+    "category": "person"
+  },
+  "000000335450.jpg": {
+    "mask_file": "000000335450_mask.png",
+    "category": "horse"
+  },
+  "000000211674.jpg": {
+    "mask_file": "000000211674_mask.png",
+    "category": "bus"
+  },
+  "000000048924.jpg": {
+    "mask_file": "000000048924_mask.png",
+    "category": "motorcycle"
+  },
+  "000000531771.jpg": {
+    "mask_file": "000000531771_mask.png",
+    "category": "oven"
+  },
+  "000000150638.jpg": {
+    "mask_file": "000000150638_mask.png",
+    "category": "dining table"
+  },
+  "000000236599.jpg": {
+    "mask_file": "000000236599_mask.png",
+    "category": "kite"
+  },
+  "000000224807.jpg": {
+    "mask_file": "000000224807_mask.png",
+    "category": "person"
+  },
+  "000000097679.jpg": {
+    "mask_file": "000000097679_mask.png",
+    "category": "car"
+  },
+  "000000273198.jpg": {
+    "mask_file": "000000273198_mask.png",
+    "category": "person"
+  },
+  "000000235778.jpg": {
+    "mask_file": "000000235778_mask.png",
+    "category": "person"
+  },
+  "000000559099.jpg": {
+    "mask_file": "000000559099_mask.png",
+    "category": "cow"
+  },
+  "000000200839.jpg": {
+    "mask_file": "000000200839_mask.png",
+    "category": "bus"
+  },
+  "000000417911.jpg": {
+    "mask_file": "000000417911_mask.png",
+    "category": "person"
+  },
+  "000000036861.jpg": {
+    "mask_file": "000000036861_mask.png",
+    "category": "parking meter"
+  },
+  "000000157601.jpg": {
+    "mask_file": "000000157601_mask.png",
+    "category": "person"
+  },
+  "000000226883.jpg": {
+    "mask_file": "000000226883_mask.png",
+    "category": "horse"
+  },
+  "000000326128.jpg": {
+    "mask_file": "000000326128_mask.png",
+    "category": "person"
+  },
+  "000000578792.jpg": {
+    "mask_file": "000000578792_mask.png",
+    "category": "motorcycle"
+  },
+  "000000249219.jpg": {
+    "mask_file": "000000249219_mask.png",
+    "category": "bus"
+  },
+  "000000491090.jpg": {
+    "mask_file": "000000491090_mask.png",
+    "category": "motorcycle"
+  },
+  "000000060507.jpg": {
+    "mask_file": "000000060507_mask.png",
+    "category": "person"
+  },
+  "000000239347.jpg": {
+    "mask_file": "000000239347_mask.png",
+    "category": "bed"
+  },
+  "000000435081.jpg": {
+    "mask_file": "000000435081_mask.png",
+    "category": "dining table"
+  },
+  "000000213830.jpg": {
+    "mask_file": "000000213830_mask.png",
+    "category": "person"
+  },
+  "000000373353.jpg": {
+    "mask_file": "000000373353_mask.png",
+    "category": "car"
+  },
+  "000000302882.jpg": {
+    "mask_file": "000000302882_mask.png",
+    "category": "person"
+  },
+  "000000105264.jpg": {
+    "mask_file": "000000105264_mask.png",
+    "category": "cow"
+  },
+  "000000336628.jpg": {
+    "mask_file": "000000336628_mask.png",
+    "category": "bus"
+  },
+  "000000318138.jpg": {
+    "mask_file": "000000318138_mask.png",
+    "category": "person"
+  },
+  "000000140556.jpg": {
+    "mask_file": "000000140556_mask.png",
+    "category": "person"
+  },
+  "000000323202.jpg": {
+    "mask_file": "000000323202_mask.png",
+    "category": "toilet"
+  },
+  "000000153299.jpg": {
+    "mask_file": "000000153299_mask.png",
+    "category": "giraffe"
+  },
+  "000000265518.jpg": {
+    "mask_file": "000000265518_mask.png",
+    "category": "sandwich"
+  },
+  "000000135410.jpg": {
+    "mask_file": "000000135410_mask.png",
+    "category": "parking meter"
+  },
+  "000000308165.jpg": {
+    "mask_file": "000000308165_mask.png",
+    "category": "person"
+  },
+  "000000163117.jpg": {
+    "mask_file": "000000163117_mask.png",
+    "category": "person"
+  },
+  "000000123480.jpg": {
+    "mask_file": "000000123480_mask.png",
+    "category": "person"
+  },
+  "000000464824.jpg": {
+    "mask_file": "000000464824_mask.png",
+    "category": "person"
+  },
+  "000000384527.jpg": {
+    "mask_file": "000000384527_mask.png",
+    "category": "chair"
+  },
+  "000000300341.jpg": {
+    "mask_file": "000000300341_mask.png",
+    "category": "person"
+  },
+  "000000157767.jpg": {
+    "mask_file": "000000157767_mask.png",
+    "category": "dining table"
+  },
+  "000000325306.jpg": {
+    "mask_file": "000000325306_mask.png",
+    "category": "zebra"
+  },
+  "000000182923.jpg": {
+    "mask_file": "000000182923_mask.png",
+    "category": "person"
+  },
+  "000000353970.jpg": {
+    "mask_file": "000000353970_mask.png",
+    "category": "chair"
+  },
+  "000000174482.jpg": {
+    "mask_file": "000000174482_mask.png",
+    "category": "bicycle"
+  },
+  "000000085157.jpg": {
+    "mask_file": "000000085157_mask.png",
+    "category": "person"
+  },
+  "000000370375.jpg": {
+    "mask_file": "000000370375_mask.png",
+    "category": "person"
+  },
+  "000000562229.jpg": {
+    "mask_file": "000000562229_mask.png",
+    "category": "person"
+  },
+  "000000450758.jpg": {
+    "mask_file": "000000450758_mask.png",
+    "category": "giraffe"
+  },
+  "000000025393.jpg": {
+    "mask_file": "000000025393_mask.png",
+    "category": "person"
+  },
+  "000000269121.jpg": {
+    "mask_file": "000000269121_mask.png",
+    "category": "person"
+  },
+  "000000377882.jpg": {
+    "mask_file": "000000377882_mask.png",
+    "category": "boat"
+  },
+  "000000286523.jpg": {
+    "mask_file": "000000286523_mask.png",
+    "category": "person"
+  },
+  "000000223955.jpg": {
+    "mask_file": "000000223955_mask.png",
+    "category": "person"
+  },
+  "000000528705.jpg": {
+    "mask_file": "000000528705_mask.png",
+    "category": "teddy bear"
+  },
+  "000000156643.jpg": {
+    "mask_file": "000000156643_mask.png",
+    "category": "bottle"
+  },
+  "000000177861.jpg": {
+    "mask_file": "000000177861_mask.png",
+    "category": "person"
+  },
+  "000000465836.jpg": {
+    "mask_file": "000000465836_mask.png",
+    "category": "person"
+  },
+  "000000329041.jpg": {
+    "mask_file": "000000329041_mask.png",
+    "category": "person"
+  },
+  "000000088432.jpg": {
+    "mask_file": "000000088432_mask.png",
+    "category": "truck"
+  },
+  "000000198510.jpg": {
+    "mask_file": "000000198510_mask.png",
+    "category": "person"
+  },
+  "000000148739.jpg": {
+    "mask_file": "000000148739_mask.png",
+    "category": "person"
+  },
+  "000000139260.jpg": {
+    "mask_file": "000000139260_mask.png",
+    "category": "dining table"
+  },
+  "000000384651.jpg": {
+    "mask_file": "000000384651_mask.png",
+    "category": "bed"
+  },
+  "000000515266.jpg": {
+    "mask_file": "000000515266_mask.png",
+    "category": "bench"
+  },
+  "000000435003.jpg": {
+    "mask_file": "000000435003_mask.png",
+    "category": "chair"
+  },
+  "000000574297.jpg": {
+    "mask_file": "000000574297_mask.png",
+    "category": "horse"
+  },
+  "000000145620.jpg": {
+    "mask_file": "000000145620_mask.png",
+    "category": "motorcycle"
+  },
+  "000000400044.jpg": {
+    "mask_file": "000000400044_mask.png",
+    "category": "person"
+  },
+  "000000476787.jpg": {
+    "mask_file": "000000476787_mask.png",
+    "category": "pizza"
+  },
+  "000000423123.jpg": {
+    "mask_file": "000000423123_mask.png",
+    "category": "person"
+  },
+  "000000400367.jpg": {
+    "mask_file": "000000400367_mask.png",
+    "category": "car"
+  },
+  "000000468632.jpg": {
+    "mask_file": "000000468632_mask.png",
+    "category": "person"
+  },
+  "000000512330.jpg": {
+    "mask_file": "000000512330_mask.png",
+    "category": "refrigerator"
+  },
+  "000000226984.jpg": {
+    "mask_file": "000000226984_mask.png",
+    "category": "oven"
+  },
+  "000000409867.jpg": {
+    "mask_file": "000000409867_mask.png",
+    "category": "cat"
+  },
+  "000000545007.jpg": {
+    "mask_file": "000000545007_mask.png",
+    "category": "clock"
+  },
+  "000000017379.jpg": {
+    "mask_file": "000000017379_mask.png",
+    "category": "tv"
+  },
+  "000000371699.jpg": {
+    "mask_file": "000000371699_mask.png",
+    "category": "dining table"
+  },
+  "000000323799.jpg": {
+    "mask_file": "000000323799_mask.png",
+    "category": "person"
+  },
+  "000000460841.jpg": {
+    "mask_file": "000000460841_mask.png",
+    "category": "bottle"
+  },
+  "000000425227.jpg": {
+    "mask_file": "000000425227_mask.png",
+    "category": "kite"
+  },
+  "000000122046.jpg": {
+    "mask_file": "000000122046_mask.png",
+    "category": "person"
+  },
+  "000000079565.jpg": {
+    "mask_file": "000000079565_mask.png",
+    "category": "giraffe"
+  },
+  "000000513688.jpg": {
+    "mask_file": "000000513688_mask.png",
+    "category": "dining table"
+  },
+  "000000532901.jpg": {
+    "mask_file": "000000532901_mask.png",
+    "category": "couch"
+  },
+  "000000374551.jpg": {
+    "mask_file": "000000374551_mask.png",
+    "category": "bird"
+  },
+  "000000362682.jpg": {
+    "mask_file": "000000362682_mask.png",
+    "category": "bus"
+  },
+  "000000125211.jpg": {
+    "mask_file": "000000125211_mask.png",
+    "category": "zebra"
+  },
+  "000000189752.jpg": {
+    "mask_file": "000000189752_mask.png",
+    "category": "dining table"
+  },
+  "000000223747.jpg": {
+    "mask_file": "000000223747_mask.png",
+    "category": "cat"
+  },
+  "000000567011.jpg": {
+    "mask_file": "000000567011_mask.png",
+    "category": "person"
+  },
+  "000000070158.jpg": {
+    "mask_file": "000000070158_mask.png",
+    "category": "zebra"
+  },
+  "000000300659.jpg": {
+    "mask_file": "000000300659_mask.png",
+    "category": "airplane"
+  }
+}

@@ -1,0 +1,6 @@
+level,word_count,prompt,clip_score
+Simple (1-2 words),2,a car,0.24927575886249542
+Basic (short phrase),6,a red car on a road,0.2996468245983124
+Moderate (one clause),8,a red sports car parked beside a lake,0.3679150342941284
+Detailed (full scene),10,a red sports car parked beside a lake at sunset,0.36659982800483704
+Highly detailed (rich description),23,"a shiny red sports car parked beside a calm lake at golden sunset, with mountains in the background and reflections on the water",0.363991379737854

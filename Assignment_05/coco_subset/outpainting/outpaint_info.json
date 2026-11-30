@@ -1,0 +1,552 @@
+{
+  "000000301061.jpg": {
+    "canvas_size": [
+      720,
+      960
+    ],
+    "original_size": [
+      480,
+      640
+    ],
+    "mask_file": "000000301061_outpaint_mask.png"
+  },
+  "000000261982.jpg": {
+    "canvas_size": [
+      685,
+      960
+    ],
+    "original_size": [
+      457,
+      640
+    ],
+    "mask_file": "000000261982_outpaint_mask.png"
+  },
+  "000000273760.jpg": {
+    "canvas_size": [
+      699,
+      960
+    ],
+    "original_size": [
+      467,
+      640
+    ],
+    "mask_file": "000000273760_outpaint_mask.png"
+  },
+  "000000248400.jpg": {
+    "canvas_size": [
+      960,
+      639
+    ],
+    "original_size": [
+      640,
+      427
+    ],
+    "mask_file": "000000248400_outpaint_mask.png"
+  },
+  "000000382030.jpg": {
+    "canvas_size": [
+      750,
+      561
+    ],
+    "original_size": [
+      500,
+      375
+    ],
+    "mask_file": "000000382030_outpaint_mask.png"
+  },
+  "000000405691.jpg": {
+    "canvas_size": [
+      960,
+      639
+    ],
+    "original_size": [
+      640,
+      427
+    ],
+    "mask_file": "000000405691_outpaint_mask.png"
+  },
+  "000000029596.jpg": {
+    "canvas_size": [
+      960,
+      642
+    ],
+    "original_size": [
+      640,
+      428
+    ],
+    "mask_file": "000000029596_outpaint_mask.png"
+  },
+  "000000076547.jpg": {
+    "canvas_size": [
+      960,
+      720
+    ],
+    "original_size": [
+      640,
+      480
+    ],
+    "mask_file": "000000076547_outpaint_mask.png"
+  },
+  "000000056344.jpg": {
+    "canvas_size": [
+      960,
+      720
+    ],
+    "original_size": [
+      640,
+      480
+    ],
+    "mask_file": "000000056344_outpaint_mask.png"
+  },
+  "000000080274.jpg": {
+    "canvas_size": [
+      960,
+      720
+    ],
+    "original_size": [
+      640,
+      480
+    ],
+    "mask_file": "000000080274_outpaint_mask.png"
+  },
+  "000000263474.jpg": {
+    "canvas_size": [
+      717,
+      960
+    ],
+    "original_size": [
+      479,
+      640
+    ],
+    "mask_file": "000000263474_outpaint_mask.png"
+  },
+  "000000384350.jpg": {
+    "canvas_size": [
+      960,
+      720
+    ],
+    "original_size": [
+      640,
+      480
+    ],
+    "mask_file": "000000384350_outpaint_mask.png"
+  },
+  "000000038829.jpg": {
+    "canvas_size": [
+      960,
+      639
+    ],
+    "original_size": [
+      640,
+      427
+    ],
+    "mask_file": "000000038829_outpaint_mask.png"
+  },
+  "000000287545.jpg": {
+    "canvas_size": [
+      960,
+      720
+    ],
+    "original_size": [
+      640,
+      480
+    ],
+    "mask_file": "000000287545_outpaint_mask.png"
+  },
+  "000000365642.jpg": {
+    "canvas_size": [
+      638,
+      960
+    ],
+    "original_size": [
+      426,
+      640
+    ],
+    "mask_file": "000000365642_outpaint_mask.png"
+  },
+  "000000525286.jpg": {
+    "canvas_size": [
+      960,
+      960
+    ],
+    "original_size": [
+      640,
+      640
+    ],
+    "mask_file": "000000525286_outpaint_mask.png"
+  },
+  "000000554595.jpg": {
+    "canvas_size": [
+      750,
+      564
+    ],
+    "original_size": [
+      500,
+      376
+    ],
+    "mask_file": "000000554595_outpaint_mask.png"
+  },
+  "000000023272.jpg": {
+    "canvas_size": [
+      750,
+      561
+    ],
+    "original_size": [
+      500,
+      375
+    ],
+    "mask_file": "000000023272_outpaint_mask.png"
+  },
+  "000000363207.jpg": {
+    "canvas_size": [
+      960,
+      720
+    ],
+    "original_size": [
+      640,
+      480
+    ],
+    "mask_file": "000000363207_outpaint_mask.png"
+  },
+  "000000555005.jpg": {
+    "canvas_size": [
+      960,
+      720
+    ],
+    "original_size": [
+      640,
+      480
+    ],
+    "mask_file": "000000555005_outpaint_mask.png"
+  },
+  "000000190637.jpg": {
+    "canvas_size": [
+      642,
+      960
+    ],
+    "original_size": [
+      428,
+      640
+    ],
+    "mask_file": "000000190637_outpaint_mask.png"
+  },
+  "000000100274.jpg": {
+    "canvas_size": [
+      960,
+      639
+    ],
+    "original_size": [
+      640,
+      427
+    ],
+    "mask_file": "000000100274_outpaint_mask.png"
+  },
+  "000000375430.jpg": {
+    "canvas_size": [
+      960,
+      639
+    ],
+    "original_size": [
+      640,
+      427
+    ],
+    "mask_file": "000000375430_outpaint_mask.png"
+  },
+  "000000357501.jpg": {
+    "canvas_size": [
+      960,
+      720
+    ],
+    "original_size": [
+      640,
+      480
+    ],
+    "mask_file": "000000357501_outpaint_mask.png"
+  },
+  "000000183049.jpg": {
+    "canvas_size": [
+      639,
+      960
+    ],
+    "original_size": [
+      427,
+      640
+    ],
+    "mask_file": "000000183049_outpaint_mask.png"
+  },
+  "000000149622.jpg": {
+    "canvas_size": [
+      960,
+      679
+    ],
+    "original_size": [
+      640,
+      453
+    ],
+    "mask_file": "000000149622_outpaint_mask.png"
+  },
+  "000000484978.jpg": {
+    "canvas_size": [
+      960,
+      735
+    ],
+    "original_size": [
+      640,
+      491
+    ],
+    "mask_file": "000000484978_outpaint_mask.png"
+  },
+  "000000185250.jpg": {
+    "canvas_size": [
+      597,
+      960
+    ],
+    "original_size": [
+      399,
+      640
+    ],
+    "mask_file": "000000185250_outpaint_mask.png"
+  },
+  "000000433774.jpg": {
+    "canvas_size": [
+      960,
+      639
+    ],
+    "original_size": [
+      640,
+      427
+    ],
+    "mask_file": "000000433774_outpaint_mask.png"
+  },
+  "000000012667.jpg": {
+    "canvas_size": [
+      960,
+      720
+    ],
+    "original_size": [
+      640,
+      480
+    ],
+    "mask_file": "000000012667_outpaint_mask.png"
+  },
+  "000000363188.jpg": {
+    "canvas_size": [
+      960,
+      637
+    ],
+    "original_size": [
+      640,
+      425
+    ],
+    "mask_file": "000000363188_outpaint_mask.png"
+  },
+  "000000007818.jpg": {
+    "canvas_size": [
+      960,
+      639
+    ],
+    "original_size": [
+      640,
+      427
+    ],
+    "mask_file": "000000007818_outpaint_mask.png"
+  },
+  "000000054654.jpg": {
+    "canvas_size": [
+      609,
+      960
+    ],
+    "original_size": [
+      407,
+      640
+    ],
+    "mask_file": "000000054654_outpaint_mask.png"
+  },
+  "000000425925.jpg": {
+    "canvas_size": [
+      960,
+      702
+    ],
+    "original_size": [
+      640,
+      468
+    ],
+    "mask_file": "000000425925_outpaint_mask.png"
+  },
+  "000000429761.jpg": {
+    "canvas_size": [
+      960,
+      642
+    ],
+    "original_size": [
+      640,
+      428
+    ],
+    "mask_file": "000000429761_outpaint_mask.png"
+  },
+  "000000319935.jpg": {
+    "canvas_size": [
+      960,
+      596
+    ],
+    "original_size": [
+      640,
+      398
+    ],
+    "mask_file": "000000319935_outpaint_mask.png"
+  },
+  "000000017436.jpg": {
+    "canvas_size": [
+      721,
+      960
+    ],
+    "original_size": [
+      481,
+      640
+    ],
+    "mask_file": "000000017436_outpaint_mask.png"
+  },
+  "000000440171.jpg": {
+    "canvas_size": [
+      615,
+      960
+    ],
+    "original_size": [
+      411,
+      640
+    ],
+    "mask_file": "000000440171_outpaint_mask.png"
+  },
+  "000000153568.jpg": {
+    "canvas_size": [
+      750,
+      600
+    ],
+    "original_size": [
+      500,
+      400
+    ],
+    "mask_file": "000000153568_outpaint_mask.png"
+  },
+  "000000262440.jpg": {
+    "canvas_size": [
+      600,
+      960
+    ],
+    "original_size": [
+      400,
+      640
+    ],
+    "mask_file": "000000262440_outpaint_mask.png"
+  },
+  "000000478862.jpg": {
+    "canvas_size": [
+      960,
+      720
+    ],
+    "original_size": [
+      640,
+      480
+    ],
+    "mask_file": "000000478862_outpaint_mask.png"
+  },
+  "000000394275.jpg": {
+    "canvas_size": [
+      960,
+      589
+    ],
+    "original_size": [
+      640,
+      393
+    ],
+    "mask_file": "000000394275_outpaint_mask.png"
+  },
+  "000000402473.jpg": {
+    "canvas_size": [
+      960,
+      720
+    ],
+    "original_size": [
+      640,
+      480
+    ],
+    "mask_file": "000000402473_outpaint_mask.png"
+  },
+  "000000323151.jpg": {
+    "canvas_size": [
+      720,
+      960
+    ],
+    "original_size": [
+      480,
+      640
+    ],
+    "mask_file": "000000323151_outpaint_mask.png"
+  },
+  "000000462728.jpg": {
+    "canvas_size": [
+      960,
+      639
+    ],
+    "original_size": [
+      640,
+      427
+    ],
+    "mask_file": "000000462728_outpaint_mask.png"
+  },
+  "000000009914.jpg": {
+    "canvas_size": [
+      960,
+      720
+    ],
+    "original_size": [
+      640,
+      480
+    ],
+    "mask_file": "000000009914_outpaint_mask.png"
+  },
+  "000000177893.jpg": {
+    "canvas_size": [
+      960,
+      642
+    ],
+    "original_size": [
+      640,
+      428
+    ],
+    "mask_file": "000000177893_outpaint_mask.png"
+  },
+  "000000368038.jpg": {
+    "canvas_size": [
+      960,
+      475
+    ],
+    "original_size": [
+      640,
+      317
+    ],
+    "mask_file": "000000368038_outpaint_mask.png"
+  },
+  "000000489842.jpg": {
+    "canvas_size": [
+      960,
+      848
+    ],
+    "original_size": [
+      640,
+      566
+    ],
+    "mask_file": "000000489842_outpaint_mask.png"
+  },
+  "000000397279.jpg": {
+    "canvas_size": [
+      960,
+      639
+    ],
+    "original_size": [
+      640,
+      427
+    ],
+    "mask_file": "000000397279_outpaint_mask.png"
+  }
+}

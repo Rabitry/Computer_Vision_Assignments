@@ -1,0 +1,3 @@
+model_name,vae,text_encoder,unet,scheduler,resolution,unet_params,vae_params,text_encoder_params,total_params
+runwayml/stable-diffusion-v1-5 (Task 1 & 2),AutoencoderKL,CLIPTextModel,UNet2DConditionModel,PNDMScheduler,512x512,860318148,83653863,123060480,1067032491
+runwayml/stable-diffusion-inpainting (Task 3 & 4),AutoencoderKL,CLIPTextModel,UNet2DConditionModel,DDIMScheduler,512x512,859535364,83653863,123060480,1066249707
