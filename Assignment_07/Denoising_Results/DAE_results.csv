@@ -1,0 +1,2 @@
+Model,Learning_Type,Sigma,MSE,PSNR,SSIM,Parameters
+DAE,Direct,25,0.002889419,25.892406,0.8024881,114307

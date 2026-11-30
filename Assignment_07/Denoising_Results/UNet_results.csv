@@ -1,0 +1,2 @@
+Model,Learning_Type,Sigma,MSE,PSNR,SSIM,Parameters
+U-Net,Direct,25,0.0018744894,27.495743,0.84199286,7747651

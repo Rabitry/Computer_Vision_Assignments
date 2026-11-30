@@ -1,0 +1,2 @@
+Model,Learning_Type,Sigma,MSE,PSNR,SSIM,Parameters
+DnCNN,Residual,25,0.0082880445,20.837421,0.5420099,559363

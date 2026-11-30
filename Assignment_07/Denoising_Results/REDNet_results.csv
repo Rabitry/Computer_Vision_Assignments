@@ -1,0 +1,2 @@
+Model,Learning_Type,Sigma,MSE,PSNR,SSIM,Parameters
+RED-Net,Direct,25,0.0017919445,27.738829,0.8401279,815363
