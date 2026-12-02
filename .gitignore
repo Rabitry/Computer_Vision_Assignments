@@ -1,0 +1,5 @@
+
+# Large model checkpoints
+Assignment_09/models/unetpp_best.pth
+Assignment_09/models/unet_best.pth
+Assignment_09/models/*.pth
